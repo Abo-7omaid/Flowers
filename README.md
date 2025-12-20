@@ -2,6 +2,20 @@
 
 A beautiful, modern, and responsive flower shop website designed to showcase fresh, seasonal bouquets and provide a seamless shopping experience.
 
+## 📸 Screenshots
+
+### Hero Section
+
+![Hero Section](screenshots/hero.png)
+
+### Our Seasonal Picks
+
+![Products Section](screenshots/products.png)
+
+### About Us
+
+![About Section](screenshots/about.png)
+
 ## 🌸 Features
 
 - **Responsive Design**: Fully optimized for desktops, tablets, and mobile devices.
