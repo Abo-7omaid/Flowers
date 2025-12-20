@@ -1,0 +1,673 @@
+*{
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    /* outline: none; */
+    border: none;
+    text-decoration: none;
+    transition: .2s linear;
+}
+   h1,h2,h3,h4,h5,h6{
+    text-transform: capitalize;
+
+        
+    }
+
+:root{
+    --pink: #e84393;
+    --white: #f9f6f2;
+    --black: #333;
+
+    --shadow-white:drop-shadow(2px 3px 2px #fff);
+  --shadow-black:drop-shadow(3px 4px 3px rgb(3, 3, 3));
+
+  --main-color: #8b008b; /* A deep magenta/purple color */
+    --light-bg: #f5f5f5; /* Light grey for the background */
+    --border: .1rem solid rgba(0, 0, 0, .1);
+}
+body{
+    background-color: var(--white);
+}
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    overflow-x: hidden;
+}
+
+section{
+    padding: 2rem 9%;
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 1rem;
+    border-radius: 5rem;
+    background: var(--black);
+    padding: 0.9rem 3.5rem;
+    cursor: pointer;
+    font-size: 1.7rem;
+    text-decoration: none;
+    color: var(--white);
+}
+.btn:hover{
+    background: var(--pink);
+}
+
+
+header{
+    position: fixed;
+    top: 0; right: 0; left: 0;
+    background: var(--white);
+    padding: 2rem 9%;
+    display:  flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0,.1);
+
+}
+
+header .logo{
+    font-size: 3rem;
+    color: var(--black);
+    font-weight: bolder;
+}
+header .logo span{
+    color: var(--pink);
+}
+
+header  .navbar a{
+    font-size: 2rem;
+    padding: 0 1.5rem;
+    color: #666;
+    font-weight: bolder;
+
+}
+
+header .navbar a:hover{
+    color: var(--pink);
+}
+
+header .icons a{
+    font-size: 3rem;
+    color: black;
+    margin-left: 1.5rem;
+}
+header .icons a:hover{
+    color: var(--pink);
+}
+
+header #toggler{
+    display: none;
+}
+
+header .fa-bars{
+    font-size: 3rem;
+    color: var(--black);
+    border-radius: .5rem;
+    padding: .5rem 1.5rem;
+    cursor: pointer;
+    /* border: .1rem solid rgba(0, 0, 0,.3); */
+    display: none;
+}
+
+.home{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    background: url(home-bg.jpg) no-repeat ;
+    background-position: center 8%;
+    background-size: cover;
+}
+
+.home .content{
+    max-width: 50rem;
+}
+
+.home .content h3{
+    font-size: 6rem;
+    color: var(--black);
+    /* filter: var(--shadow-white); */
+}
+.home .content span{
+    font-size: 3.5rem;
+    color: var(--pink);
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.home .content p{
+    font-size: 1.5rem;
+    color: var(--black);
+    padding: 1rem 0;
+    line-height: 1.5;
+    /* filter: var(--shadow-black); */
+
+}
+
+.heading {
+    text-align: center;
+    font-size: 4rem;
+    color: var(--black);
+    padding-bottom: 2rem;
+    font-weight: 700;
+}
+.products .description {
+    text-align: center;
+    font-size: 1.8rem;
+    color: var(--black);
+    padding-bottom: 4rem;
+    max-width: 80rem;
+    margin: 0 auto;
+}
+.btn {
+    display: inline-block;
+    padding: .9rem 3rem;
+    border-radius: .5rem;
+    color: var(--white);
+    background: var(--pink);
+    font-size: 1.7rem;
+    cursor: pointer;
+    text-transform: capitalize;
+    margin-top: 1rem;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background: var(--black); /* Slightly darker shade on hover */
+}
+.small-btn {
+    padding: .7rem 2rem;
+    font-size: 1.5rem;
+}
+
+.large-btn {
+    padding: 1rem 4rem;
+    font-size: 1.8rem;
+}
+.products {
+    background: var(--light-bg);
+}
+
+.products .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr));
+    gap: 3rem;
+}
+
+.products .product-card {
+    background: var(--white);
+    border: var(--border);
+    text-align: center;
+    padding: 2.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .05);
+}
+
+.products .product-card .image-wrapper img {
+    height: 25rem;
+    object-fit: cover;
+    width: 100%;
+    border-radius: .5rem;
+    margin-bottom: 1.5rem;
+}
+
+.products .product-card h4 {
+    font-size: 2.5rem;
+    color: var(--black);
+    padding: 1rem 0;
+}
+
+.products .product-card .price {
+    font-size: 2rem;
+    color: var(--pink);
+    display: block;
+    margin-bottom: 1.5rem;
+}
+
+.products .view-all {
+    text-align: center;
+    padding-top: 4rem;
+
+    
+}
+.about{
+
+     width: 100%;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+.about-container{
+     width: 100%;
+     padding: 1.2rem;
+    display: flex;
+
+    padding-right: 2rem;
+
+} 
+
+
+
+.about-container .about-img{
+
+
+    /* transform: translateX(-7%); */
+     min-width: 60%;
+    background: url(rose-7903170.jpg);
+    background-position:   center 25%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: -10;
+     box-shadow: 
+        0 15px 40px rgba(0,0,0,0.15),
+        inset 0 2px 6px rgba(0, 0, 0, 0.6);
+    /* border-radius: 20px;    */
+   
+}
+
+.about-container .about-content{
+    min-width: 40%;
+    height: 80vh;
+    align-self: center;
+    padding: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column; 
+    background-color: var(--black);
+    
+    z-index: 11;
+    border: var(--border);
+    filter: var(--shadow-white);
+    perspective: 1000px;
+    
+     background: linear-gradient(135deg, #2b2b2b, #1f1f1f);
+    padding: 40px;
+ 
+    color: white;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.35),  
+        inset 0 2px 6px rgba(123, 123, 123, 0.12); 
+    
+    transform: translateZ(0);
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+
+
+}
+
+
+.about-container .about-content h3{
+    color: var(--light-bg);
+    font-size: 3.5rem;
+    line-height: 1.5;
+    
+}
+
+.about-container .about-content span{
+    color: var(--pink);
+    
+}
+
+
+.about-container .about-content p{
+    color: var(--light-bg);
+    font-size: 1.8rem;
+    line-height: 1.5;
+
+    
+}
+
+ .about-img .about-effect{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+   
+
+
+}
+.about-img .about-effect .large-btn{
+    margin: 1.2rem;
+    /* display: none; */
+    
+    
+
+}
+
+.about-img .about-effect:hover{
+   background-color: rgba(253, 250, 250, 0.525);
+
+   .large-btn{
+    display: block;
+   }
+
+
+}
+
+
+
+.footer {
+    background: var(--black); /* Dark background for high contrast */
+    padding: 5rem 9%;
+}
+
+.footer .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    gap: 2.5rem;
+}
+.footer .box-container .btn:hover{
+    background-color: var(--light-bg);
+    color: var(--pink);
+}
+
+.footer .box-container .box h3 {
+    font-size: 2.5rem;
+    color: var(--pink);
+    padding: 1rem 0;
+    font-weight: bolder;
+}
+
+.footer .box-container .box p {
+    font-size: 1.5rem;
+    color: var(--light-bg);
+    padding: 1rem 0;
+    line-height: 1.8;
+}
+
+.footer .box-container .box .link {
+    display: block;
+    font-size: 1.6rem;
+    color: var(--light-bg);
+    padding: 1rem 0;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer .box-container .box .link:hover {
+    color: var(--pink);
+}
+
+.footer .box-container .box .link i {
+    color: var(--pink);
+    padding-right: .5rem;
+}
+
+/* Social Media Icons */
+.footer .box-container .box .share a {
+    height: 4.5rem;
+    width: 4.5rem;
+    line-height: 4.5rem;
+    border-radius: 50%;
+    font-size: 2rem;
+    color: var(--white);
+    background: #444;
+    text-align: center;
+    margin-right: .5rem;
+    transition: background-color 0.3s;
+}
+
+.footer .box-container .box .share a:hover {
+    background: var(--pink);
+}
+
+/* Newsletter Form */
+.footer .box-container .box form input[type="email"] {
+    width: 100%;
+    padding: 1.2rem;
+    border-radius: .5rem;
+    border: none;
+    font-size: 1.6rem;
+    margin: 1rem 0;
+}
+
+.footer .box-container .box form .btn {
+    width: 100%;
+    text-align: center;
+}
+
+/* Payment Icons (Placeholder) */
+.footer .box-container .box .payment-icons i {
+    font-size: 3.5rem;
+    max-width: 20rem; /* Keeps icons manageable */
+    margin-top: 2rem;
+    color: var(--pink);
+}
+
+/* Copyright Bar */
+.footer .credit {
+    text-align: center;
+    font-size: 1.6rem;
+    padding-top: 3rem;
+    margin-top: 3rem;
+    border-top: .1rem solid #444;
+    color: #aaa;
+}
+
+.footer .credit span {
+    color: var(--pink);
+}
+
+
+/* -------------------
+   MEDIA QUERIES (Footer Responsiveness)
+   ------------------- */
+@media (max-width: 991px) {
+    .footer {
+        padding: 5rem 5%;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer .box-container {
+        /* On tablets and phones, let the grid stack naturally */
+        grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* media queries */
+
+@media (max-width:991px) {
+
+    html{
+        font-size: 55%;
+    }
+
+    header{
+        padding: 2rem;
+    }
+
+
+
+}
+
+
+@media (min-width:768px) and (max-width:990px){
+
+
+    .about{
+        min-height: 90vh;
+    }
+    
+
+    
+}
+
+@media (max-width:767px) {
+
+
+section{
+    padding: 0.2rem 9%;
+}
+
+
+   header .fa-bars{
+    display: block;
+    font-size: 2.5rem;
+
+   }
+
+   header .navbar{
+    position: absolute;
+    top: 100%; right: 0; left: 0;
+    background: var(--white);
+    border-top: .1rem solid rgba(0, 0, 0,.1);
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+
+}
+
+header #toggler:checked ~ .navbar{
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+
+   header .navbar a{
+    margin: 1.5rem;
+    padding: 1.5rem;
+    background: var(--white);
+    color: var(--black);
+    font-weight: bolder;
+    border-top: .1rem solid rgba(0, 0, 0,.1);
+    display: block;
+   }
+
+   .home{
+        
+        /* background-position:  90% center; */
+        background: url(bg-rotate.jpg) no-repeat;
+        background-size: cover;
+        /* background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(home-bg.jpg) no-repeat center 60% / cover; */
+        background-position: center 80%;
+        
+
+   }
+
+   .home .content p{
+    color: var(--white);
+   }
+.home .content h3{
+    color: var(--white);
+   }
+   .home  .btn{
+    background-color: var(--pink);
+    color: var(--white);
+   }
+   .home  .btn:hover{
+    background-color: var(--white);
+    color: var(--black);
+   }
+
+.about-container{
+    min-height: 80vh;
+    width: 100%;
+    display: block;
+ }
+
+   .about-container .about-content{
+   background-color: var(--black);
+    height: auto;
+    min-width: 100%;
+    text-align: center;
+    padding: 1.3rem;
+   }
+
+   .about-container .about-img{
+       width: 100%;
+       min-height: 65vh;
+       background-image: url(rose-7903170.jpg);
+       background-size: cover;
+       background-position: center 8%;
+   }
+   }
+
+   .about-container .about-img .about-effect{
+    background-color: transparent;
+    width: 100%;
+    height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .large-btn{
+        display: none;
+    }
+
+   }
+    .about-container .about-img .about-effect:hover{
+        .large-btn{
+            display: block;
+        }
+
+    }
+   .large-btn {
+    padding: 1rem 4rem;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+}
+
+
+
+
+@media (max-width:450px) {
+
+    html{
+        font-size: 50%;
+    }
+
+ 
+    
+}
+@media (min-width:990px) {
+
+  .about-container  .about-img{
+transform: translateX(-7%);
+  border-bottom-right-radius: 20px;
+        border-top-right-radius: 20px; 
+      
+    
+    }
+   .about-container .about-content{
+    border-bottom-left-radius: 20px;
+        border-top-left-radius: 20px; 
+          position: relative;
+    left: 5%;
+    }
+  
+
+   .about-container {
+    min-height: 80vh;
+
+   }
+
+   .about-effect .large-btn{
+    /* position: relative; */
+    /* left: 4%; */
+    width: 100%;
+    height: 100vh;
+    display: block;
+    /* background-color: #1f1f1f; */
+   }
+
+
+}
